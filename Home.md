@@ -10,6 +10,7 @@
 #### TODO:
  - Update to latest P2
  - Switch to using `plot_plot_id` instead of plot coordinates.
+ - Fix outstanding bugs
  - Physical mailbox + simpler comment system
  - Rating system
  - WebUI
